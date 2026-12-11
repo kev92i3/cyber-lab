@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cyber Lab - Anti-phishing</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      text-align: center;
+      padding: 35px 20px;
+    }
+    main {
+      max-width: 430px;
+      margin: 40px auto;
+      padding: 25px;
+      background: #1e293b;
+      border-radius: 18px;
+    }
+    button {
+      padding: 14px 22px;
+      border: 0;
+      border-radius: 9px;
+      background: #facc15;
+      font-weight: bold;
+      font-size: 16px;
+    }
+    #lesson { display: none; text-align: left; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>🛡️ Cyber Lab</h1>
+    <p><strong>Simulation pédagogique anti-phishing</strong></p>
+    <p>
+      Tu reçois un message qui prétend que ton compte
+      va être suspendu. Que fais-tu ?
+    </p>
+    <button onclick="showLesson()">Analyser le message</button>
+    <section id="lesson">
+      <h2>⚠️ Les signes suspects</h2>
+      <ul>
+        <li>Un sentiment d'urgence.</li>
+        <li>Une menace de suspension.</li>
+        <li>Un lien dont l'adresse est inconnue.</li>
+        <li>Une demande éventuelle de mot de passe.</li>
+      </ul>
+      <p>Ne clique pas sur les liens suspects et ne partage jamais tes identifiants.</p>
+      <h3>Tu viens d'apprendre à repérer une tentative de phishing !</h3>
+    </section>
+  </main>
+  <script>
+    function showLesson() {
+      document.getElementById("lesson").style.display = "block";
+    }
+  </script>
+</body>
+</html>
